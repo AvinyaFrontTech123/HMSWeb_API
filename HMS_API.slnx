@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HMS_API/HMS_API.csproj" />
+  <Project Path="HMS_BusinessEntities/HMS_BusinessEntities.csproj" />
+  <Project Path="HMS_BusinessLogic/HMS_BusinessLogic.csproj" Id="f632a4a9-be5e-43a1-8fa3-aab7b1e3d632" />
+  <Project Path="HMS_DataAccess/HMS_DataAccess.csproj" />
+</Solution>

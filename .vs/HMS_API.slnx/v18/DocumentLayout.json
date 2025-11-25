@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\HMS_NEW\\HMS_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|c:\\hms_new\\hms_api\\hms_dataaccess\\uow\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|solutionrelative:hms_dataaccess\\uow\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F632A4A9-BE5E-43A1-8FA3-AAB7B1E3D632}|HMS_BusinessLogic\\HMS_BusinessLogic.csproj|c:\\hms_new\\hms_api\\hms_businesslogic\\services\\security_mgmt\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F632A4A9-BE5E-43A1-8FA3-AAB7B1E3D632}|HMS_BusinessLogic\\HMS_BusinessLogic.csproj|solutionrelative:hms_businesslogic\\services\\security_mgmt\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|c:\\hms_new\\hms_api\\hms_api\\controllers\\security_mgmt\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|solutionrelative:hms_api\\controllers\\security_mgmt\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|c:\\hms_new\\hms_api\\hms_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|solutionrelative:hms_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|c:\\hms_new\\hms_api\\hms_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|solutionrelative:hms_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|c:\\hms_new\\hms_api\\hms_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{234AA33A-6520-0A4D-EB71-CE84A3E2654D}|HMS_API\\HMS_API.csproj|solutionrelative:hms_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|c:\\hms_new\\hms_api\\hms_dataaccess\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|solutionrelative:hms_dataaccess\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|c:\\hms_new\\hms_api\\hms_dataaccess\\repositories\\security_mgmt\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0FC0210-ED59-F908-EA80-816F1C3AF4D4}|HMS_DataAccess\\HMS_DataAccess.csproj|solutionrelative:hms_dataaccess\\repositories\\security_mgmt\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685643A5-14BE-75CD-5749-6773EE3156D1}|HMS_BusinessEntities\\HMS_BusinessEntities.csproj|c:\\hms_new\\hms_api\\hms_businessentities\\mappers\\security_mgmt\\securitymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685643A5-14BE-75CD-5749-6773EE3156D1}|HMS_BusinessEntities\\HMS_BusinessEntities.csproj|solutionrelative:hms_businessentities\\mappers\\security_mgmt\\securitymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685643A5-14BE-75CD-5749-6773EE3156D1}|HMS_BusinessEntities\\HMS_BusinessEntities.csproj|c:\\hms_new\\hms_api\\hms_businessentities\\models\\security_mgmt\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685643A5-14BE-75CD-5749-6773EE3156D1}|HMS_BusinessEntities\\HMS_BusinessEntities.csproj|solutionrelative:hms_businessentities\\models\\security_mgmt\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Program.cs",
+              "RelativeDocumentMoniker": "HMS_API\\Program.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Program.cs",
+              "RelativeToolTip": "HMS_API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:51:26.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessLogic\\Services\\Security_Mgmt\\UserService.cs",
+              "RelativeDocumentMoniker": "HMS_BusinessLogic\\Services\\Security_Mgmt\\UserService.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessLogic\\Services\\Security_Mgmt\\UserService.cs",
+              "RelativeToolTip": "HMS_BusinessLogic\\Services\\Security_Mgmt\\UserService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:37:55.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "HMS_API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "HMS_API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:36:35.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Controllers\\Security_Mgmt\\UserController.cs",
+              "RelativeDocumentMoniker": "HMS_API\\Controllers\\Security_Mgmt\\UserController.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_API\\Controllers\\Security_Mgmt\\UserController.cs",
+              "RelativeToolTip": "HMS_API\\Controllers\\Security_Mgmt\\UserController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:36:47.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\UOW\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "HMS_DataAccess\\UOW\\UnitOfWork.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\UOW\\UnitOfWork.cs",
+              "RelativeToolTip": "HMS_DataAccess\\UOW\\UnitOfWork.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:38:32.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SecurityMappingProfile.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessEntities\\Mappers\\Security_Mgmt\\SecurityMappingProfile.cs",
+              "RelativeDocumentMoniker": "HMS_BusinessEntities\\Mappers\\Security_Mgmt\\SecurityMappingProfile.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessEntities\\Mappers\\Security_Mgmt\\SecurityMappingProfile.cs",
+              "RelativeToolTip": "HMS_BusinessEntities\\Mappers\\Security_Mgmt\\SecurityMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:37:36.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_API\\appsettings.json",
+              "RelativeDocumentMoniker": "HMS_API\\appsettings.json",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_API\\appsettings.json",
+              "RelativeToolTip": "HMS_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T02:42:58.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\Repositories\\Security_Mgmt\\UserRepository.cs",
+              "RelativeDocumentMoniker": "HMS_DataAccess\\Repositories\\Security_Mgmt\\UserRepository.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\Repositories\\Security_Mgmt\\UserRepository.cs",
+              "RelativeToolTip": "HMS_DataAccess\\Repositories\\Security_Mgmt\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:38:10.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "HMS_DataAccess\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_DataAccess\\Repositories\\Repository.cs",
+              "RelativeToolTip": "HMS_DataAccess\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:38:18.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessEntities\\Models\\Security_Mgmt\\UserDto.cs",
+              "RelativeDocumentMoniker": "HMS_BusinessEntities\\Models\\Security_Mgmt\\UserDto.cs",
+              "ToolTip": "C:\\HMS_NEW\\HMS_API\\HMS_BusinessEntities\\Models\\Security_Mgmt\\UserDto.cs",
+              "RelativeToolTip": "HMS_BusinessEntities\\Models\\Security_Mgmt\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:37:31.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
